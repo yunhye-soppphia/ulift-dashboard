@@ -1,16 +1,12 @@
 {
   "meta": {
-    "updatedAt": "2026-11-28T06:16:09.836Z",
-    "from": "2026-11-08",
-    "to": "2026-11-27",
+    "updatedAt": "2026-11-29T05:35:53.849Z",
+    "from": "2026-11-09",
+    "to": "2026-11-28",
     "fetchDays": 20
   },
-  "mau": 2440,
+  "mau": 2437,
   "dau": [
-    {
-      "date": "2026-11-08",
-      "count": 202
-    },
     {
       "date": "2026-11-09",
       "count": 185
@@ -73,7 +69,7 @@
     },
     {
       "date": "2026-11-24",
-      "count": 206
+      "count": 207
     },
     {
       "date": "2026-11-25",
@@ -81,14 +77,18 @@
     },
     {
       "date": "2026-11-26",
-      "count": 176
+      "count": 177
     },
     {
       "date": "2026-11-27",
       "count": 160
+    },
+    {
+      "date": "2026-11-28",
+      "count": 176
     }
   ],
-  "paidCount": 295,
+  "paidCount": 290,
   "retention": {
     "d3Rate": 53.8,
     "d7Rate": 53.8,
@@ -99,73 +99,77 @@
   "paidMetrics": {
     "avgWeeklyVisit": 10.2,
     "avgDailyStudyMin": 3.6,
-    "avgDailyCells": 6.7,
-    "badgeRate": 38,
-    "badgeUidCount": 112
+    "avgDailyCells": 6.5,
+    "badgeRate": 37.2,
+    "badgeUidCount": 108
   },
   "retentionImprove": {
     "first3DayRate": 38.5,
     "first3DayCount": 5,
-    "deepLearningRate": 61.7,
-    "deepLearningCount": 182,
-    "quickReturnRate": 83.5,
-    "quickReturnCount": 147,
-    "quickReturnBase": 176
+    "deepLearningRate": 62.1,
+    "deepLearningCount": 180,
+    "quickReturnRate": 84.9,
+    "quickReturnCount": 152,
+    "quickReturnBase": 179
   },
   "topCourses": [
     {
       "course": "Claude Code 입문",
-      "count": 3242
-    },
-    {
-      "course": "SQL 첫걸음",
-      "count": 1860
-    },
-    {
-      "course": "파이썬 핸즈온 초급",
-      "count": 1834
+      "count": 3248
     },
     {
       "course": "Claude Cowork 활용",
-      "count": 1812
+      "count": 1870
+    },
+    {
+      "course": "파이썬 핸즈온 초급",
+      "count": 1813
+    },
+    {
+      "course": "SQL 첫걸음",
+      "count": 1697
     },
     {
       "course": "파이썬 도약",
-      "count": 1371
+      "count": 1353
     },
     {
       "course": "GPT-6 Astra 입문",
-      "count": 1280
-    },
-    {
-      "course": "파이썬 첫걸음",
-      "count": 1175
-    },
-    {
-      "course": "Claude MCP 활용",
-      "count": 1158
-    },
-    {
-      "course": "Gemini 완전 정복",
-      "count": 1124
+      "count": 1256
     },
     {
       "course": "n8n 업무 자동화 입문",
-      "count": 1097
+      "count": 1168
+    },
+    {
+      "course": "Claude MCP 활용",
+      "count": 1157
+    },
+    {
+      "course": "Gemini 완전 정복",
+      "count": 1127
+    },
+    {
+      "course": "파이썬 첫걸음",
+      "count": 1031
     }
   ],
   "courseTrials": [
     {
       "course": "AI 업무 꿀팁",
-      "count": 32
+      "count": 38
     },
     {
       "course": "Claude Cowork 활용",
       "count": 24
     },
     {
-      "course": "React 첫걸음",
+      "course": "AI 마케팅",
       "count": 18
+    },
+    {
+      "course": "React 첫걸음",
+      "count": 17
     },
     {
       "course": "AI 세일즈",
@@ -176,23 +180,19 @@
       "count": 12
     },
     {
-      "course": "AI 마케팅",
-      "count": 12
-    },
-    {
       "course": "Gemini 완전 정복",
-      "count": 9
+      "count": 10
     },
     {
-      "course": "Nano Banana 완전 정복",
-      "count": 6
-    },
-    {
-      "course": "파이썬 첫걸음",
+      "course": "파이썬 AI 주식 분석",
       "count": 6
     },
     {
       "course": "n8n 업무 자동화 입문",
+      "count": 6
+    },
+    {
+      "course": "Claude Code 핸즈온 1",
       "count": 6
     }
   ],
@@ -209,15 +209,15 @@
       "medianTime": 433500,
       "meanTime": 147225100,
       "couponRate": 0,
-      "avgVisits": 504
+      "avgVisits": 512.2
     },
-    "trialConversionRate": 12.5,
-    "totalTrialUsers": 16
+    "trialConversionRate": 11.8,
+    "totalTrialUsers": 17
   },
   "funnel": [
     {
       "step": "LDM7 방문",
-      "count": 42
+      "count": 41
     },
     {
       "step": "쿠폰 모달 오픈",
@@ -239,8 +239,8 @@
   "ldm7Behavior": [
     {
       "action": "/products",
-      "count": 4,
-      "avgDuration": 18000
+      "count": 5,
+      "avgDuration": 110800
     },
     {
       "action": "/",
