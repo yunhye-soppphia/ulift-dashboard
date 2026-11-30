@@ -1,16 +1,12 @@
 {
   "meta": {
-    "updatedAt": "2026-11-29T05:35:53.849Z",
-    "from": "2026-11-09",
-    "to": "2026-11-28",
+    "updatedAt": "2026-11-30T06:07:19.812Z",
+    "from": "2026-11-10",
+    "to": "2026-11-29",
     "fetchDays": 20
   },
-  "mau": 2437,
+  "mau": 2441,
   "dau": [
-    {
-      "date": "2026-11-09",
-      "count": 185
-    },
     {
       "date": "2026-11-10",
       "count": 226
@@ -69,7 +65,7 @@
     },
     {
       "date": "2026-11-24",
-      "count": 207
+      "count": 209
     },
     {
       "date": "2026-11-25",
@@ -85,10 +81,14 @@
     },
     {
       "date": "2026-11-28",
-      "count": 176
+      "count": 179
+    },
+    {
+      "date": "2026-11-29",
+      "count": 191
     }
   ],
-  "paidCount": 290,
+  "paidCount": 292,
   "retention": {
     "d3Rate": 53.8,
     "d7Rate": 53.8,
@@ -97,103 +97,103 @@
     "d7Count": 7
   },
   "paidMetrics": {
-    "avgWeeklyVisit": 10.2,
-    "avgDailyStudyMin": 3.6,
-    "avgDailyCells": 6.5,
-    "badgeRate": 37.2,
+    "avgWeeklyVisit": 7.7,
+    "avgDailyStudyMin": 3.7,
+    "avgDailyCells": 4.8,
+    "badgeRate": 37,
     "badgeUidCount": 108
   },
   "retentionImprove": {
     "first3DayRate": 38.5,
     "first3DayCount": 5,
-    "deepLearningRate": 62.1,
-    "deepLearningCount": 180,
-    "quickReturnRate": 84.9,
-    "quickReturnCount": 152,
-    "quickReturnBase": 179
+    "deepLearningRate": 57.9,
+    "deepLearningCount": 169,
+    "quickReturnRate": 83.4,
+    "quickReturnCount": 151,
+    "quickReturnBase": 181
   },
   "topCourses": [
     {
       "course": "Claude Code 입문",
-      "count": 3248
-    },
-    {
-      "course": "Claude Cowork 활용",
-      "count": 1870
+      "count": 2460
     },
     {
       "course": "파이썬 핸즈온 초급",
-      "count": 1813
+      "count": 1513
+    },
+    {
+      "course": "Claude Cowork 활용",
+      "count": 1446
     },
     {
       "course": "SQL 첫걸음",
-      "count": 1697
+      "count": 1174
     },
     {
       "course": "파이썬 도약",
-      "count": 1353
-    },
-    {
-      "course": "GPT-6 Astra 입문",
-      "count": 1256
+      "count": 1105
     },
     {
       "course": "n8n 업무 자동화 입문",
-      "count": 1168
-    },
-    {
-      "course": "Claude MCP 활용",
-      "count": 1157
+      "count": 1047
     },
     {
       "course": "Gemini 완전 정복",
-      "count": 1127
+      "count": 902
     },
     {
-      "course": "파이썬 첫걸음",
-      "count": 1031
+      "course": "Claude MCP 활용",
+      "count": 888
+    },
+    {
+      "course": "GPT-6 Astra 입문",
+      "count": 841
+    },
+    {
+      "course": "AI 업무 꿀팁",
+      "count": 754
     }
   ],
   "courseTrials": [
     {
       "course": "AI 업무 꿀팁",
-      "count": 38
+      "count": 33
     },
     {
       "course": "Claude Cowork 활용",
-      "count": 24
+      "count": 19
     },
     {
       "course": "AI 마케팅",
-      "count": 18
+      "count": 13
     },
     {
       "course": "React 첫걸음",
-      "count": 17
-    },
-    {
-      "course": "AI 세일즈",
-      "count": 12
+      "count": 13
     },
     {
       "course": "ChatGPT 완전 정복",
-      "count": 12
-    },
-    {
-      "course": "Gemini 완전 정복",
       "count": 10
     },
     {
-      "course": "파이썬 AI 주식 분석",
-      "count": 6
+      "course": "AI 세일즈",
+      "count": 8
     },
     {
       "course": "n8n 업무 자동화 입문",
-      "count": 6
+      "count": 5
     },
     {
       "course": "Claude Code 핸즈온 1",
-      "count": 6
+      "count": 5
+    },
+    {
+      "course": "Nano Banana 완전 정복",
+      "count": 5
+    },
+    {
+      "course": "파이썬 첫걸음",
+      "count": 5
     }
   ],
   "cohort": {
@@ -202,14 +202,14 @@
       "medianTime": 769500,
       "meanTime": 769500,
       "couponRate": 0,
-      "avgVisits": 1893
+      "avgVisits": 1281
     },
     "direct": {
       "count": 11,
-      "medianTime": 433500,
-      "meanTime": 147225100,
+      "medianTime": 313000,
+      "meanTime": 670778,
       "couponRate": 0,
-      "avgVisits": 512.2
+      "avgVisits": 375.5
     },
     "trialConversionRate": 11.8,
     "totalTrialUsers": 17
@@ -217,7 +217,7 @@
   "funnel": [
     {
       "step": "LDM7 방문",
-      "count": 41
+      "count": 45
     },
     {
       "step": "쿠폰 모달 오픈",
@@ -239,53 +239,58 @@
   "ldm7Behavior": [
     {
       "action": "/products",
-      "count": 5,
-      "avgDuration": 110800
+      "count": 7,
+      "avgDuration": 106167
+    },
+    {
+      "action": "/free trial",
+      "count": 1,
+      "avgDuration": 5000
     },
     {
       "action": "/",
-      "count": 2,
+      "count": 1,
       "avgDuration": 4000
     },
     {
       "action": "AI 완전정복 패키지 365",
       "count": 1,
       "avgDuration": 189000
-    },
-    {
-      "action": "/free trial",
-      "count": 1,
-      "avgDuration": 5000
     }
   ],
   "tossPages": [
     {
       "page": "/voucher",
-      "count": 51,
+      "count": 42,
       "avgDuration": 5375
     },
     {
       "page": "/voucher/products/평생교육 스페셜 패키지",
-      "count": 27,
+      "count": 23,
       "avgDuration": null
     },
     {
+      "page": "/welcome",
+      "count": 10,
+      "avgDuration": 4333
+    },
+    {
       "page": "/first timer",
-      "count": 18,
+      "count": 9,
       "avgDuration": null
     },
     {
       "page": "/",
-      "count": 12,
+      "count": 9,
       "avgDuration": 37000
     },
     {
-      "page": "/welcome",
-      "count": 8,
-      "avgDuration": 4500
+      "page": "/courses",
+      "count": 5,
+      "avgDuration": null
     },
     {
-      "page": "/courses",
+      "page": "/products",
       "count": 3,
       "avgDuration": null
     }
