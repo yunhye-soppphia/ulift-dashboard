@@ -1,223 +1,60 @@
 {
   "meta": {
-    "updatedAt": "2026-12-01T14:13:45.896Z",
-    "from": "2026-11-11",
-    "to": "2026-11-30",
+    "updatedAt": "2026-12-02T20:01:34.374Z",
+    "from": "2026-11-12",
+    "to": "2026-12-01",
     "fetchDays": 20
   },
-  "mau": 2440,
-  "dau": [
-    {
-      "date": "2026-11-11",
-      "count": 183
-    },
-    {
-      "date": "2026-11-12",
-      "count": 205
-    },
-    {
-      "date": "2026-11-13",
-      "count": 195
-    },
-    {
-      "date": "2026-11-14",
-      "count": 178
-    },
-    {
-      "date": "2026-11-15",
-      "count": 187
-    },
-    {
-      "date": "2026-11-16",
-      "count": 193
-    },
-    {
-      "date": "2026-11-17",
-      "count": 250
-    },
-    {
-      "date": "2026-11-18",
-      "count": 222
-    },
-    {
-      "date": "2026-11-19",
-      "count": 180
-    },
-    {
-      "date": "2026-11-20",
-      "count": 178
-    },
-    {
-      "date": "2026-11-21",
-      "count": 149
-    },
-    {
-      "date": "2026-11-22",
-      "count": 169
-    },
-    {
-      "date": "2026-11-23",
-      "count": 219
-    },
-    {
-      "date": "2026-11-24",
-      "count": 209
-    },
-    {
-      "date": "2026-11-25",
-      "count": 203
-    },
-    {
-      "date": "2026-11-26",
-      "count": 177
-    },
-    {
-      "date": "2026-11-27",
-      "count": 160
-    },
-    {
-      "date": "2026-11-28",
-      "count": 180
-    },
-    {
-      "date": "2026-11-29",
-      "count": 192
-    },
-    {
-      "date": "2026-11-30",
-      "count": 225
-    }
-  ],
-  "paidCount": 302,
+  "mau": 0,
+  "dau": [],
+  "paidCount": 0,
   "retention": {
-    "d3Rate": 54.5,
-    "d7Rate": 54.5,
-    "base": 11,
-    "d3Count": 6,
-    "d7Count": 6
+    "d3Rate": 0,
+    "d7Rate": 0,
+    "base": 0,
+    "d3Count": 0,
+    "d7Count": 0
   },
   "paidMetrics": {
-    "avgWeeklyVisit": 7.4,
-    "avgDailyStudyMin": 3.7,
-    "avgDailyCells": 4.5,
-    "badgeRate": 35.1,
-    "badgeUidCount": 106
+    "avgWeeklyVisit": 0,
+    "avgDailyStudyMin": 0,
+    "avgDailyCells": 0,
+    "badgeRate": 0,
+    "badgeUidCount": 0
   },
   "retentionImprove": {
-    "first3DayRate": 45.5,
-    "first3DayCount": 5,
-    "deepLearningRate": 55.3,
-    "deepLearningCount": 167,
-    "quickReturnRate": 82.1,
-    "quickReturnCount": 147,
-    "quickReturnBase": 179
+    "first3DayRate": 0,
+    "first3DayCount": 0,
+    "deepLearningRate": 0,
+    "deepLearningCount": 0,
+    "quickReturnRate": 0,
+    "quickReturnCount": 0,
+    "quickReturnBase": 0
   },
-  "topCourses": [
-    {
-      "course": "Claude Code 입문",
-      "count": 2444
-    },
-    {
-      "course": "파이썬 핸즈온 초급",
-      "count": 1345
-    },
-    {
-      "course": "Claude Cowork 활용",
-      "count": 1313
-    },
-    {
-      "course": "n8n 업무 자동화 입문",
-      "count": 1166
-    },
-    {
-      "course": "SQL 첫걸음",
-      "count": 1164
-    },
-    {
-      "course": "파이썬 도약",
-      "count": 1154
-    },
-    {
-      "course": "GPT-6 Astra 입문",
-      "count": 894
-    },
-    {
-      "course": "파이썬 첫걸음",
-      "count": 849
-    },
-    {
-      "course": "Claude MCP 활용",
-      "count": 798
-    },
-    {
-      "course": "Gemini 완전 정복",
-      "count": 739
-    }
-  ],
-  "courseTrials": [
-    {
-      "course": "AI 업무 꿀팁",
-      "count": 37
-    },
-    {
-      "course": "Claude Cowork 활용",
-      "count": 18
-    },
-    {
-      "course": "AI 마케팅",
-      "count": 13
-    },
-    {
-      "course": "React 첫걸음",
-      "count": 13
-    },
-    {
-      "course": "ChatGPT 완전 정복",
-      "count": 10
-    },
-    {
-      "course": "AI 세일즈",
-      "count": 8
-    },
-    {
-      "course": "파이썬 AI 주식 분석",
-      "count": 5
-    },
-    {
-      "course": "Nano Banana 완전 정복",
-      "count": 5
-    },
-    {
-      "course": "파이썬 첫걸음",
-      "count": 5
-    },
-    {
-      "course": "Claude Code 핸즈온 1",
-      "count": 5
-    }
-  ],
+  "topCourses": [],
+  "courseTrials": [],
   "cohort": {
     "trial": {
-      "count": 2,
-      "medianTime": 769500,
-      "meanTime": 769500,
+      "count": 0,
+      "medianTime": null,
+      "meanTime": null,
       "couponRate": 0,
-      "avgVisits": 1294.5
+      "avgVisits": 0
     },
     "direct": {
-      "count": 9,
-      "medianTime": 252000,
-      "meanTime": 738571,
+      "count": 0,
+      "medianTime": null,
+      "meanTime": null,
       "couponRate": 0,
-      "avgVisits": 411
+      "avgVisits": 0
     },
-    "trialConversionRate": 10,
-    "totalTrialUsers": 20
+    "trialConversionRate": 0,
+    "totalTrialUsers": 0
   },
   "funnel": [
     {
       "step": "LDM7 방문",
-      "count": 41
+      "count": 0
     },
     {
       "step": "쿠폰 모달 오픈",
@@ -233,61 +70,9 @@
     },
     {
       "step": "결제 완료",
-      "count": 11
+      "count": 0
     }
   ],
-  "ldm7Behavior": [
-    {
-      "action": "/products",
-      "count": 7,
-      "avgDuration": 106167
-    },
-    {
-      "action": "/free trial",
-      "count": 1,
-      "avgDuration": 3000
-    },
-    {
-      "action": "AI 완전정복 패키지 365",
-      "count": 1,
-      "avgDuration": 189000
-    }
-  ],
-  "tossPages": [
-    {
-      "page": "/voucher",
-      "count": 36,
-      "avgDuration": 5571
-    },
-    {
-      "page": "/voucher/products/평생교육 스페셜 패키지",
-      "count": 13,
-      "avgDuration": null
-    },
-    {
-      "page": "/welcome",
-      "count": 10,
-      "avgDuration": 4333
-    },
-    {
-      "page": "/first timer",
-      "count": 9,
-      "avgDuration": null
-    },
-    {
-      "page": "/",
-      "count": 8,
-      "avgDuration": 37000
-    },
-    {
-      "page": "/courses",
-      "count": 5,
-      "avgDuration": null
-    },
-    {
-      "page": "/products",
-      "count": 3,
-      "avgDuration": null
-    }
-  ]
+  "ldm7Behavior": [],
+  "tossPages": []
 }
